@@ -2,10 +2,8 @@ import type { StaticImageData } from 'next/image';
 
 // Company logos - Static imports
 import evans from '@/public/companies/evans-consoles-logo.jpeg';
-import idotogetherlogo from '@/public/companies/idotogether-logo.webp';
 import launchcode from '@/public/companies/launchcode.png';
 import opit from '@/public/companies/opit-logo.png';
-import solvexlogo from '@/public/companies/solvex-logo.svg';
 
 // Project images - Static imports
 import hennessy from '@/public/projects/hennessy.webp';
@@ -230,34 +228,12 @@ const experiences: Experience[] = [
     date: 'January 2024 - Present',
     points: [
       'Consolidated a separate reporting app into the core platform, <strong>retiring a parallel React codebase</strong>, and rebuilt <strong>40+ reports</strong> and <strong>15+ dashboards</strong> in <strong>Vue 3</strong> for <strong>300+ staff</strong>.',
-      'Rebuilt the month-end <strong>Vertical Market Report</strong>, cutting it from weeks of manual assembly to <strong>15 seconds</strong>.',
-      "Built the <strong>Project Budget Tracker</strong>, one of the platform's largest modules, replacing a shared Excel workbook that produced version conflicts, lost files, and hours of re-entry with shared editing, audit history, and ERP integration.",
-      "Built the <strong>Bill of Materials costing</strong> app, turning the modeling software's raw Excel export into the revision-tracked BoM the shop floor builds from.",
-      'Replaced manual identity and ERP data sync with a <strong>BullMQ and Redis worker engine</strong>, moving LDAP joiner and leaver provisioning and <strong>MySQL to PostgreSQL replication</strong> onto an unattended daily cron.',
-      "Integrated <strong>Microsoft Entra</strong> SSO over <strong>OIDC</strong> into another team's PHP ProcessMaker fork and <strong>Angular</strong> suite.",
-      'Review pull requests both ways with the senior developers, and wrote the API docs the other Evans teams build on.',
-    ],
-  },
-  {
-    title: 'Full-Stack Developer',
-    companyName: 'iDoTogether',
-    icon: idotogetherlogo,
-    iconBg: '#FDFBF7',
-    date: 'July 2025 - Present',
-    points: [
-      'Built and operate <strong>iDoTogether</strong>, a wedding planning SaaS on <strong>Next.js</strong>, <strong>Supabase</strong>, and Vercel, live since May 2026 with 400+ users and paying customers, and handle their support and feedback directly.',
-      'Built the guest photo board: guests upload on reception Wi-Fi with browser-side compression and resumable uploads, and a live slideshow runs on <strong>Supabase Realtime</strong>, covered by <strong>Vitest</strong> and rate limited by Vercel WAF.',
-      'Built the <strong>Stripe</strong> billing path with webhook signature verification and two-layer idempotency, so duplicate deliveries are no-ops rather than double charges.',
-    ],
-  },
-  {
-    title: 'Full-Stack Developer (Contract)',
-    companyName: 'Solvex Digital',
-    icon: solvexlogo,
-    iconBg: '#FFFFFF',
-    date: 'November 2024 - August 2026',
-    points: [
-      'Delivered five client sites in <strong>Next.js</strong> on Vercel, scoping each with the client, including a CMS-backed inventory system for an automotive collection.',
+      'Rebuilt the month-end Vertical Market Report, cutting it from weeks of manual assembly to <strong>15 seconds</strong>.',
+      'Built a <strong>Claude Code</strong> pipeline the team and the PM now use for ProcessMaker updates, cutting a typical change from 1 to 2 weeks to about <strong>5 minutes</strong>.',
+      'Designed it so Claude turns a plain-English ticket into a change across the process, forms and plugin, a person approves it, and <strong>Playwright</strong> tests every route on a <strong>Docker</strong> copy, which found broken workflows in production.',
+      "Built the Project Budget Tracker, one of the platform's largest modules, replacing a shared Excel workbook that produced version conflicts, lost files, and hours of re-entry with shared editing, audit history, and ERP integration.",
+      "Built the <strong>Bill of Materials</strong> costing app that turns the modeling software's raw Excel export into the revision-tracked BoM every production order now goes through.",
+      "Replaced manual LDAP provisioning and <strong>MySQL to PostgreSQL</strong> sync with a <strong>BullMQ and Redis</strong> worker engine, and added <strong>Microsoft Entra</strong> SSO over <strong>OIDC</strong> to another team's PHP ProcessMaker fork.",
     ],
   },
   {

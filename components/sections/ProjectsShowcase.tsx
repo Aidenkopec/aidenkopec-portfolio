@@ -255,8 +255,8 @@ const ProjectDetail: React.FC<{
 
           {project.tier === 'client' && (
             <p className='mt-3 text-[13px] leading-[21px] text-secondary/70'>
-              Built and delivered through Solvex Digital, the agency I founded.
-              The site is live. The source stays private.
+              Built and delivered for a client. The site is live. The source
+              stays private.
             </p>
           )}
 
@@ -501,7 +501,7 @@ const ProjectsShowcase: React.FC<{ projects: Project[] }> = ({ projects }) => {
     <>
       <SectionHeader
         title='Projects'
-        intro='Client work, products I run, and a few experiments.'
+        intro='Client work, products I built, and a few experiments.'
       />
 
       {/* Both gates read false until after hydration, so the server HTML and

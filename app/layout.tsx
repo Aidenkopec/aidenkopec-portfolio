@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   },
   title: 'Aiden Kopec - Full-Stack Software Developer Portfolio',
   description:
-    'Aiden Kopec is a Full-Stack Software Developer specializing in scalable web apps, AI tools, and backend automations. Delivering $2M+ in business impact with expertise in Next.js, Vue.js, TypeScript, Node.js, EdgeDB, and modern technologies for efficiency and growth.',
+    'Aiden Kopec is a Full-Stack Software Developer specializing in scalable web apps, AI tools, and backend automations, with expertise in Next.js, Vue.js, TypeScript, Node.js, and PostgreSQL.',
   keywords: [
     'Aiden Kopec',
     'full-stack developer',
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     'Vue.js',
     'TypeScript',
     'Node.js',
-    'EdgeDB',
+    'PostgreSQL',
     'portfolio',
     'software developer portfolio',
   ],
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Aiden Kopec - Full-Stack Software Developer Portfolio',
     description:
-      "Discover Aiden Kopec's portfolio: Building scalable web apps, AI tools, and backend automations with Next.js, Vue.js, TypeScript, Node.js, and EdgeDB. $2M+ in business impact.",
+      "Discover Aiden Kopec's portfolio: Building scalable web apps, AI tools, and backend automations with Next.js, Vue.js, TypeScript, Node.js, and PostgreSQL.",
     url: 'https://aidenkopec.com',
     siteName: 'Aiden Kopec Portfolio',
     locale: 'en_US',
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Aiden Kopec - Full-Stack Software Developer Portfolio',
     description:
-      'Aiden Kopec: Full-Stack Developer creating scalable web apps, AI tools, and automations. Expertise in Next.js, Vue.js, TypeScript, Node.js, EdgeDB.',
+      'Aiden Kopec: Full-Stack Developer creating scalable web apps, AI tools, and automations. Expertise in Next.js, Vue.js, TypeScript, Node.js, PostgreSQL.',
   },
   icons: {
     icon: '/favicon.ico',
